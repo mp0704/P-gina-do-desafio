@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>EcoEnergy</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>EcoEnergy</h1>
+            <p> Energia sustentvél para um futuro melhor</p>
+            <button
+            onclick="window.location = '#rodape'"> Solicitar orçamento</button>
+        </header>
+        <section class="cards">
+            <div class="card" onclick="window.location = 'energia.html'">
+                <h3>Energia Solar</h3>
+                <p> Reduzir sua conta de luz com Energia limpa</p>
+                </div>
+                <div class="card" onclick="window.location = 'Empresas.html'">
+                    <h3> Empresas</h3>
+                    <p> soluções para negócios economizarem mais</p>
+                </div>
+                <div class="card" onclick="window.location = 'Consultoria.html'">
+                    <h3> Consultoria</h3>
+                    <p> Análise completa do seu consumo energético</p>
+                </div>
+        </section>
+        <section id="from">
+            <h2> Entre em contato</h2>
+            <form onsubmit="enviar(event)">
+                <input type="text" placeholder="Nome" required>
+                <input type="email" placeholder="Email" required>
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+         <footer>
+            <p id="rodape"> 2026 EcoEnergy</p>
+         </footer>
+         <script src="script.js"></script>
+    </body>
+</html>
